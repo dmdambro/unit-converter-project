@@ -1,0 +1,66 @@
+@font-face {
+    font-family: Inter;
+    src: url("Inter.ttf");
+}
+
+
+body {
+    background: #f4f4f4;
+    margin: 0;
+    text-align: center;
+    font-family: Inter;
+    font-weight: bold;
+    color: #414141;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+}
+
+#hero {
+    background: #6943FF;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 40px;
+    width: 560px;
+}
+
+input {
+    background: #6943FF;
+    color: white;
+    width: 65px;
+    height: 45px;
+    border: 2px solid #B295FF;
+    border-radius: 4px;
+    margin: 10px auto;
+    font-family: inherit;
+    font-size: 40px;
+    font-weight: 800;
+    padding: 5px 10px;
+    text-align: center;
+}
+
+#convert-btn {
+    background: white;
+    color: #414141;
+    border: none;
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: inherit;
+    font-weight: 500;
+}
+
+#calculations {
+    border: 1px solid #414141;
+    width: 635px;
+}
+
+.result {
+    background: white;
+    color: #5A537B;
+    padding: 10px 80px;
+    margin: 10px auto;
+    white-space: nowrap;
+}
